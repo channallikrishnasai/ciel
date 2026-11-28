@@ -30,9 +30,16 @@ http.createServer((req, res) => {
         'Content-Range': `bytes ${start}-${end}/${stat.size}`,
         'Content-Length': end - start + 1,
       });
-      return fs.createReadStream(file, { start, end }).pipe(res);
+      return send(fs.createReadStream(file, { start, end }), res);
     }
     res.writeHead(200, { 'Content-Type': type, 'Accept-Ranges': 'bytes', 'Content-Length': stat.size });
-    fs.createReadStream(file).pipe(res);
+    send(fs.createReadStream(file), res);
   });
 }).listen(port, () => console.log(`Running at http://localhost:${port}`));
+
+// A video seek aborts the request mid-stream; without these handlers that error crashes the server.
+function send(stream, res) {
+  stream.on('error', () => res.destroy());
+  res.on('close', () => stream.destroy());
+  stream.pipe(res);
+}
