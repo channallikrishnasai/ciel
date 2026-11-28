@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CIEL · Fashion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">CIEL</div>
+    <button id="bag" class="bag">Bag <span>0</span></button>
+  </header>
+
+  <main class="stage">
+    <div class="slide" id="slide">
+      <div class="garment" id="garment"></div>
+    </div>
+    <div class="caption">
+      <h1 id="title"></h1>
+      <p id="blurb"></p>
+      <button id="add" class="explore">Add to bag ↗</button>
+    </div>
+    <div class="arrows">
+      <button id="prev" aria-label="Previous">←</button>
+      <button id="next" aria-label="Next">→</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
