@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Céleste",
+    "reference": "80421763",
+    "price": 179,
+    "currency": "INR",
+    "composition": "Shell: 100% cotton jacquard. Raised embroidery: 100% cotton yarn. Lining: 100% cotton.",
+    "care": "Protect the raised embroidery from rough surfaces and jewellery. Reshape while damp. Cool iron on the reverse; never iron directly over the embroidery.",
+    "washing": "Hand wash cold, inside out, with similar colours and mild detergent. Do not soak, bleach, wring or tumble dry. Dry flat in the shade."
+  },
+  {
+    "name": "Ivoire",
+    "reference": "80421764",
+    "price": 149,
+    "currency": "INR",
+    "composition": "Shell: 98% cotton, 2% elastane twill. Lining: 100% cotton.",
+    "care": "Hang on a broad hanger to preserve the collar and shoulders. Cool iron on the reverse. Avoid prolonged exposure to direct sunlight.",
+    "washing": "Machine wash at 30°C on a gentle cycle, zipped and inside out, with similar light colours. Do not bleach or tumble dry. Reshape and line dry in the shade."
+  },
+  {
+    "name": "Ardoise",
+    "reference": "80421765",
+    "price": 139,
+    "currency": "INR",
+    "composition": "Shell: 100% cotton twill. Lining: 100% cotton.",
+    "care": "Air between wears and store on a broad hanger. Cool iron on the reverse. Keep away from rough surfaces to protect the matte finish.",
+    "washing": "Machine wash at 30°C on a gentle cycle, zipped and inside out, with similar dark colours. Do not bleach or tumble dry. Reshape and line dry in the shade."
+  }
+]

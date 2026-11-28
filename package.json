@@ -2,7 +2,7 @@
   "name": "ciel",
   "version": "1.0.0",
   "private": true,
-  "description": "Concept fashion website with a product carousel.",
+  "description": "Concept fashion website: rotate each embroidered jacket.",
   "scripts": {
     "start": "node server.js"
   }

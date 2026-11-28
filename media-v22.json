@@ -1,0 +1,105 @@
+{
+  "products": [
+    {
+      "photo": "assets/atelier.jpg",
+      "rotation": "assets/products-0-mobile-v21.mp4",
+      "mobileRotation": "assets/products-0-mobile-v21.mp4",
+      "frames": {
+        "base": "assets/turn-v22/products-0",
+        "count": 121,
+        "duration": 5.041667,
+        "width": 1920,
+        "height": 1072,
+        "fps": 24,
+        "extension": "jpg"
+      }
+    },
+    {
+      "photo": "assets/ivory.jpg",
+      "rotation": "assets/products-1-mobile-v21.mp4",
+      "mobileRotation": "assets/products-1-mobile-v21.mp4",
+      "frames": {
+        "base": "assets/turn-v22/products-1",
+        "count": 121,
+        "duration": 5.041667,
+        "width": 1920,
+        "height": 1072,
+        "fps": 24,
+        "extension": "jpg"
+      }
+    },
+    {
+      "photo": "assets/slate.jpg",
+      "rotation": "assets/products-2-mobile-v21.mp4",
+      "mobileRotation": "assets/products-2-mobile-v21.mp4",
+      "frames": {
+        "base": "assets/turn-v22/products-2",
+        "count": 121,
+        "duration": 5.041667,
+        "width": 1920,
+        "height": 1072,
+        "fps": 24,
+        "extension": "jpg"
+      }
+    }
+  ],
+  "wear": [
+    {
+      "photo": "assets/man-blue-front-v14.jpg",
+      "rotation": "assets/wear-0-mobile-v21.mp4",
+      "backCorrection": [
+        0,
+        0,
+        0
+      ],
+      "mobileRotation": "assets/wear-0-mobile-v21.mp4",
+      "frames": {
+        "base": "assets/turn-v22/wear-0",
+        "count": 73,
+        "duration": 3.041667,
+        "width": 1920,
+        "height": 1072,
+        "fps": 24,
+        "extension": "jpg"
+      }
+    },
+    {
+      "photo": "assets/man-ivory-front-v14.jpg",
+      "rotation": "assets/wear-1-mobile-v21.mp4",
+      "backCorrection": [
+        0,
+        0,
+        0
+      ],
+      "mobileRotation": "assets/wear-1-mobile-v21.mp4",
+      "frames": {
+        "base": "assets/turn-v22/wear-1",
+        "count": 73,
+        "duration": 3.041667,
+        "width": 1920,
+        "height": 1072,
+        "fps": 24,
+        "extension": "jpg"
+      }
+    },
+    {
+      "photo": "assets/man-slate-front-v14.jpg",
+      "rotation": "assets/wear-2-mobile-v21.mp4",
+      "backCorrection": [
+        0,
+        0,
+        0
+      ],
+      "mobileRotation": "assets/wear-2-mobile-v21.mp4",
+      "frames": {
+        "base": "assets/turn-v22/wear-2",
+        "count": 73,
+        "duration": 3.041667,
+        "width": 1920,
+        "height": 1072,
+        "fps": 24,
+        "extension": "jpg"
+      }
+    }
+  ]
+}
