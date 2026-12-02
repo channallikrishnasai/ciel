@@ -3,7 +3,7 @@
     {
       "photo": "assets/atelier.jpg",
       "rotation": "assets/products-0-mobile-v21.mp4",
-      "mobileRotation": "assets/products-0-mobile-v21.mp4",
+      "mobileRotation": "assets/products-0-m1280-v24.mp4",
       "frames": {
         "base": "assets/turn-v22/products-0",
         "count": 121,
@@ -17,7 +17,7 @@
     {
       "photo": "assets/ivory.jpg",
       "rotation": "assets/products-1-mobile-v21.mp4",
-      "mobileRotation": "assets/products-1-mobile-v21.mp4",
+      "mobileRotation": "assets/products-1-m1280-v24.mp4",
       "frames": {
         "base": "assets/turn-v22/products-1",
         "count": 121,
@@ -31,7 +31,7 @@
     {
       "photo": "assets/slate.jpg",
       "rotation": "assets/products-2-mobile-v21.mp4",
-      "mobileRotation": "assets/products-2-mobile-v21.mp4",
+      "mobileRotation": "assets/products-2-m1280-v24.mp4",
       "frames": {
         "base": "assets/turn-v22/products-2",
         "count": 121,
@@ -52,7 +52,7 @@
         0,
         0
       ],
-      "mobileRotation": "assets/wear-0-mobile-v21.mp4",
+      "mobileRotation": "assets/wear-0-m1280-v24.mp4",
       "frames": {
         "base": "assets/turn-v22/wear-0",
         "count": 73,
@@ -71,7 +71,7 @@
         0,
         0
       ],
-      "mobileRotation": "assets/wear-1-mobile-v21.mp4",
+      "mobileRotation": "assets/wear-1-m1280-v24.mp4",
       "frames": {
         "base": "assets/turn-v22/wear-1",
         "count": 73,
@@ -90,7 +90,7 @@
         0,
         0
       ],
-      "mobileRotation": "assets/wear-2-mobile-v21.mp4",
+      "mobileRotation": "assets/wear-2-m1280-v24.mp4",
       "frames": {
         "base": "assets/turn-v22/wear-2",
         "count": 73,

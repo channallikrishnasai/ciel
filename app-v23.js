@@ -74,7 +74,8 @@ function stopVideos(keepUrl=null){
 function presentVideo(v){if(activeVideo!==v||v._disposed||!v._show)return;v.style.opacity='1';applyView(v);v.hidden=false;v.style.zIndex='2';$('photograph').style.visibility='visible';}
 
 async function showPhoto(src,token){const image=new Image();image.src=src;await image.decode();if(token===ticket){$('photograph').src=src;$('photograph').style.filter=src===media.wear?.[state.index]?.back&&media.wear[state.index].backCorrection?.some(n=>Math.abs(n)>.0001)?`url(#back-grade-${state.index})`:'none';$('photograph').alt=state.mode==='wear'?`Male model wearing ${pieces[state.index].name} in the blue atelier`:state.mode==='rack'?'Three jackets on a curved rail in a blue atelier':`${pieces[state.index].name} jacket in close-up in the blue atelier`;}}
-function rotationFor(asset){return asset.mobileRotation||asset.rotation;}
+// phones get the 1280px short-GOP cut: each drag step decodes at most 2 small frames instead of up to 6 full-HD ones
+function rotationFor(asset){return (isMobileLayout()||touchDevice())&&asset.mobileRotation||asset.rotation;}
 function watchSeek(v){
  clearTimeout(v._seekWatch);
  v._seekWatch=setTimeout(async()=>{
@@ -311,7 +312,7 @@ function tick(time){
  if(moving)scheduleFrame();
 }
 showBag();update();view={...goal};scheduleFrame();
-Promise.all([Promise.resolve(),fetch('media-v22.json').then(r=>{if(!r.ok)throw new Error('Media configuration unavailable');return r.json();}),loadHitMaps()]).then(([,m])=>{media=m;buildPhotoGrades();state.ready=true;update();const queued=requestedView;requestedView=null;if(queued)enter(queued.mode,queued.index);const warm=()=>setTimeout(()=>{if(state.mode==='rack'&&!state.busy)getVideo(rotationFor(media.products[0])).catch(()=>{});},300);if($('photograph').complete)warm();else $('photograph').addEventListener('load',warm,{once:true});}).catch(()=>notify('The atelier could not load. Please refresh.'));
+Promise.all([Promise.resolve(),fetch('media-v22.json?v=24').then(r=>{if(!r.ok)throw new Error('Media configuration unavailable');return r.json();}),loadHitMaps()]).then(([,m])=>{media=m;buildPhotoGrades();state.ready=true;update();const queued=requestedView;requestedView=null;if(queued)enter(queued.mode,queued.index);const warm=()=>setTimeout(()=>{if(state.mode==='rack'&&!state.busy)getVideo(rotationFor(media.products[0])).catch(()=>{});},300);if($('photograph').complete)warm();else $('photograph').addEventListener('load',warm,{once:true});}).catch(()=>notify('The atelier could not load. Please refresh.'));
 fetch('products.json').then(r=>r.json()).then(data=>{productData=data;showBag();update();}).catch(()=>{});
 window.__CIEL={version:'atelier-v23',frameCacheStats,hitTest:garmentAtNormalized,selectedSizes,state,select,rack,wear:()=>enter('wear',state.index),get video(){return activeVideo;}};
 
